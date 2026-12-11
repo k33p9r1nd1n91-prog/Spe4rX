@@ -13,6 +13,7 @@ def main():
     ap.add_argument("--scope", default="scope.example.json", help="scope JSON file")
     ap.add_argument("--state", default="./state/data", help="state dir")
     ap.add_argument("--out", default="./reports", help="report output dir")
+    ap.add_argument("--program", help="program name (loads programs/<name>/scope.json)")
     ap.add_argument("--domain", help="target domain for recon")
     args = ap.parse_args()
 
