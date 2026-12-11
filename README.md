@@ -37,7 +37,7 @@ scope -> recon engine -> state store -> checkers -> triage -> report draft -> hu
 | `checks/` | DOM XSS, auth/access, JS secrets |
 | `triage/` | LLM ranking of candidate findings |
 | `report/` | Draft reports for human review |
-| `openvpn/` | VPN configs for safe testing |
+| `openvpn/` | VPN configs + [OpenVPN upstream](https://github.com/OpenVPN/openvpn) submodule for safe testing |
 
 ## 🎯 Bug Classes (v1)
 
