@@ -1,0 +1,3 @@
+[submodule "openvpn/upstream"]
+	path = openvpn/upstream
+	url = https://github.com/OpenVPN/openvpn.git
