@@ -3,7 +3,7 @@ scope:
 	javac java/ScopeManager.java
 	g++ -std=c++17 cpp/scope.cpp -o cpp/scope
 run:
-	python gui/app.py
+	python main.py --help
 run-cli:
 	python main.py --help
 clean:
