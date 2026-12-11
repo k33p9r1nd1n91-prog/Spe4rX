@@ -13,10 +13,18 @@ def main():
     ap.add_argument("--scope", required=True, help="scope JSON file")
     ap.add_argument("--state", default="./state/data", help="state dir")
     ap.add_argument("--out", default="./reports", help="report output dir")
-    ap.add_argument("--domain", help="target domain for recon")
+    ap.add_argument("--program", help="program name (loads programs/<name>/scope.json)")
     args = ap.parse_args()
 
-    scope = ScopeManager(args.scope)
+    if args.program:
+        from state.program_scope import ProgramScope
+        scope_data = ProgramScope().load(args.program)
+        import tempfile, json, pathlib
+        tmp = pathlib.Path(tempfile.mktemp(suffix=".json"))
+        tmp.write_text(json.dumps(scope_data))
+        scope = ScopeManager(str(tmp))
+    else:
+        scope = ScopeManager(args.scope)
     rl = RateLimiter()
     st = StateStore(args.state)
     recon = ReconEngine(scope, rl, st)
