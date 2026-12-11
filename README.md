@@ -49,7 +49,17 @@ scope -> recon engine -> state store -> checkers -> triage -> report draft -> hu
 
 Copy `config/api_keys.example.json` to `config/api_keys.json` (gitignored) or set env vars: `HACKERONE_TOKEN`, `GITHUB_TOKEN`, `OPENAI_API_KEY`.
 
-## 📜 License
+## 🙏 Acknowledgements
+
+Thank you to the developers and maintainers of the tools that make Spe4rX possible:
+
+- **OpenVPN** — https://github.com/OpenVPN/openvpn — secure VPN for safe testing
+- **ProjectDiscovery** — subfinder, httpx, nuclei — recon & probing
+- **PortSwigger** — Web Security Academy — learning resource
+- **TryHackMe / PentesterLab** — hands-on practice labs
+- **OWASP** — security guidance and testing methodology
+
+And to every open-source contributor whose work underpins this project.
 
 MIT
 
